@@ -1,4 +1,4 @@
-<p align="center"><img src="https://raw.githubusercontent.com/gs-applabs/gs-applabs/main/assets/banner.svg" width="100%" alt="GS App Labs"/></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gs-applabs/gs-applabs/main/assets/banner-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gs-applabs/gs-applabs/main/assets/banner-light.svg"/><img src="https://raw.githubusercontent.com/gs-applabs/gs-applabs/main/assets/banner-light.svg" alt="GS App Labs" width="100%"/></picture></p>
 
 # Σεμινάριο ΕΚΠΑ / Educational seminar
 
